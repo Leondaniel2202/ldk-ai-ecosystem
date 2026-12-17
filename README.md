@@ -1,0 +1,18 @@
+# LDK AI Ecosystem
+
+A personal AI ecosystem for data integration, intelligent automation and personal management.
+
+## Pillars
+
+1. Finance
+2. Personal Organisation
+3. Health & Sport
+4. Travel
+5. Knowledge & Learning
+6. Career & Professional Development
+7. Private Software Projects
+
+## Documentation
+
+- [Components](docs/components.md)
+- [Finance](docs/pillars/finance.md)
