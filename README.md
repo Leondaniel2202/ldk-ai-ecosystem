@@ -18,3 +18,4 @@ A personal AI ecosystem for data integration, intelligent automation and persona
 - [Finance](docs/pillars/finance.md)
 - [Personal Organisation](docs/pillars/organisation.md)
 - [Health & Sport](docs/pillars/health-and-sport.md)
+- [Travel](docs/pillars/travel.md)
