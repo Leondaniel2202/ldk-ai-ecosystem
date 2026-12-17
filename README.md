@@ -20,3 +20,4 @@ A personal AI ecosystem for data integration, intelligent automation and persona
 - [Health & Sport](docs/pillars/health-and-sport.md)
 - [Travel](docs/pillars/travel.md)
 - [Knowledge & Learning](docs/pillars/knowledge-and-learning.md)
+- [Career & Professional Development](docs/pillars/career.md)
